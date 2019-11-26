@@ -10,6 +10,6 @@ ___
 * [El ciclo de desarrollo ágil](https://github.com/alvarov98/GESPRO_teoria_19/wiki/El-ciclo-de-desarrollo-%C3%A1gil)
 * [Principales modelos de la gestión ágil](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Principales-modelos-de-la-gesti%C3%B3n-%C3%A1gil)
 
-**Gestión de proyectos ¿Formal o Ágil?
+**GESTIÓN DE PROYECTOS ¿FORMAL O ÁGIL?**
 ___
 * [¿Ágil, clásica, predictiva …?](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Principales-modelos-de-la-gesti%C3%B3n-%C3%A1gil)

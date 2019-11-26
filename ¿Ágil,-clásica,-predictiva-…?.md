@@ -8,4 +8,5 @@ Debido al surgimiento de una nueva forma para la gestión de proyectos se tuvo q
 * Gestión de proyectos
      * Ágil
      * Adaptable
+
 Y se dejaron de utilizar pesado para la antigua por tener connotación peyorativa y adaptativa para evitar un anglicismo.

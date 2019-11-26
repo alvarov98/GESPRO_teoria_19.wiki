@@ -1,5 +1,5 @@
 **INICIO**
-* [Presentación](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Inicio)
+* [Presentación](https://github.com/alvarov98/GESPRO_teoria_19/wiki)
 
 **GESTIÓN ÁGIL**
 * [¿Qué es la gestión ágil?](https://github.com/alvarov98/GESPRO_teoria_19/wiki/%C2%BFQu%C3%A9-es-la-gesti%C3%B3n-%C3%A1gil%3F)

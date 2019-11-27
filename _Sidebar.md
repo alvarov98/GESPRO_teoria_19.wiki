@@ -13,3 +13,4 @@ ___
 **GESTIÓN DE PROYECTOS ¿FORMAL O ÁGIL?**
 ___
 * [¿Ágil, clásica, predictiva …?](https://github.com/alvarov98/GESPRO_teoria_19/wiki/%C2%BF%C3%81gil,-cl%C3%A1sica,-predictiva-%E2%80%A6%3F)
+* [Preferencias de la gestión ágil](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Preferencias-de-la-gesti%C3%B3n-%C3%A1gil)

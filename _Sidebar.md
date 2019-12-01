@@ -16,3 +16,4 @@ ___
 * [Preferencias de la gestión ágil](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Preferencias-de-la-gesti%C3%B3n-%C3%A1gil)
 * [Características de la gestión de proyectos predictiva](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Caracter%C3%ADsticas-de-la-gesti%C3%B3n-de-proyectos-predictiva)
 * [Hay otras premisas](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Hay-otras-premisas)
+* [¿Cuándo y por qué emplear uno u otro estilo de gestión?](https://github.com/alvarov98/GESPRO_teoria_19/wiki/%C2%BFCu%C3%A1ndo-y-por-qu%C3%A9-emplear-uno-u-otro-estilo-de-gesti%C3%B3n%3F)

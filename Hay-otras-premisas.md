@@ -2,7 +2,7 @@ Existen dos premisas en las que se cimentan el desarrollo de la gestión de proy
 - Todos los proyectos comparten patrones de ejecución.
 - Tiene un objetivo de entregar el producto en unas fechas y costes definidos.
 
-1- No existe una única manera de gestionar todo tipo de proyectos:
+>1- No existe una única manera de gestionar todo tipo de proyectos:
 Hay muchas características que diferencias a proyectos que no tiene una gran importancia pero existen otras que permiten utilizar diferentes estrategias de gestión.
 Características diferenciales:
 -Componente innovador que se espera del resultado.

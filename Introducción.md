@@ -1,0 +1,3 @@
+El grado de éxito de Scrum Management en una empresa no depende sólo de los roles y las responsabilidades directamente relacionadas con la gestión de los proyectos (cliente y equipo). Las organizaciones son realidades sistémicas, inter-relacionadas, y aunque el libro cubre sólo el área de gestión de los proyectos, veremos los roles implicados directamente en la ejecución del proyecto o solución técnica, y el área directiva o de management de la organización.
+
+El conjunto de responsabilidades que se deben cubrir de forma coordinada y alineada con la visión de la organización, se clasifican en las tres siguientes categorías.

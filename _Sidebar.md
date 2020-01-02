@@ -31,7 +31,7 @@ ___
 
 **ROLES Y RESPONSABILIDADES DE PROYECTO**
 ___
-* [Introducción]()
+* [Introducción](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n)
 * [Responsabilidades generales Scrum Management]()
 * [Responsabilidades y roles “del proyecto”]()
 * [El propietario del producto]()

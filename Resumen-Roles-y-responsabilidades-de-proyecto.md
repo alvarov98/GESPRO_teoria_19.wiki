@@ -13,6 +13,7 @@ Las responsabilidades del funcionamiento de Scrum Management en la organización
 * Tecnología ágil
 
 El rol de propietario del producto tiene las responsabilidades de producto.
+
 El equipo:
 * Auto - organización
 * El uso de tecnología y técnicas ágiles en el desarrollo del sistema

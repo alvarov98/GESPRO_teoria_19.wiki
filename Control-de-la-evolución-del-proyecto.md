@@ -23,4 +23,5 @@ Las prácticas y el entorno de trabajo ágiles facilitan la colaboración del eq
 *Visión general del proceso 
 
 Scrum denomina “sprint” a cada iteración de desarrollo y según las características del proyecto y las circunstancias del sprint puede determinarse una duración desde una hasta dos meses, aunque no suele ser recomendable hacerlos de más de un mes. 
+
 El sprint es el núcleo central que proporciona la base de desarrollo iterativo e incremental. El desarrollo Scrum está formado por: las reuniones, los roles y los elementos.

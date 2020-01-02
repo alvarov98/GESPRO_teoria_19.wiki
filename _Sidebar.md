@@ -28,3 +28,13 @@ ___
 * [Los elementos]()
 * [Los roles]()
 * [Resumen]()
+
+**ROLES Y RESPONSABILIDADES DE PROYECTO**
+___
+* [Introducción]()
+* [Responsabilidades generales Scrum Management]()
+* [Responsabilidades y roles “del proyecto”]()
+* [El propietario del producto]()
+* [El equipo]()
+* [Scrum Manager – Team Leader]()
+* [Resumen]()

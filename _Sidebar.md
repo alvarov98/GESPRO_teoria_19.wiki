@@ -36,5 +36,5 @@ ___
 * [Responsabilidades y roles “del proyecto”](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Responsabilidades-y-roles-%E2%80%9Cdel-proyecto%E2%80%9D)
 * [El propietario del producto](https://github.com/alvarov98/GESPRO_teoria_19/wiki/El-propietario-del-producto)
 * [El equipo](https://github.com/alvarov98/GESPRO_teoria_19/wiki/El-equipo)
-* [Scrum Manager – Team Leader]()
+* [Scrum Manager – Team Leader](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Scrum-Manager-%E2%80%93-Team-Leader)
 * [Resumen]()

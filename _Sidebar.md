@@ -22,12 +22,12 @@ ___
 **INTRODUCCIÓN AL MODELO SCRUM**
 ___
 * [El origen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/El-origen)
-* [Introducción al modelo]()
-* [Control de la evolución del proyecto]()
-* [Las reuniones]()
-* [Los elementos]()
-* [Los roles]()
-* [Resumen]()
+* [Introducción al modelo](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n-al-modelo)
+* [Control de la evolución del proyecto](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Control-de-la-evoluci%C3%B3n-del-proyecto)
+* [Las reuniones](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Las-reuniones)
+* [Los elementos](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Los-elementos)
+* [Los roles](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Los-roles)
+* [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen-Introducci%C3%B3n)
 
 **ROLES Y RESPONSABILIDADES DE PROYECTO**
 ___

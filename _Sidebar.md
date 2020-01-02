@@ -21,7 +21,7 @@ ___
 
 **INTRODUCCIÓN AL MODELO SCRUM**
 ___
-* [El origen]()
+* [El origen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/El-origen)
 * [Introducción al modelo]()
 * [Control de la evolución del proyecto]()
 * [Las reuniones]()

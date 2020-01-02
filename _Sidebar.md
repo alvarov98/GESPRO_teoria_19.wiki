@@ -33,7 +33,7 @@ ___
 ___
 * [Introducción](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n)
 * [Responsabilidades generales Scrum Management](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Responsabilidades-generales-Scrum-Management)
-* [Responsabilidades y roles “del proyecto”]()
+* [Responsabilidades y roles “del proyecto”](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Responsabilidades-y-roles-%E2%80%9Cdel-proyecto%E2%80%9D)
 * [El propietario del producto]()
 * [El equipo]()
 * [Scrum Manager – Team Leader]()

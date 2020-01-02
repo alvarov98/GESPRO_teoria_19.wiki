@@ -18,3 +18,13 @@ ___
 * [Hay otras premisas](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Hay-otras-premisas)
 * [¿Cuándo y por qué emplear uno u otro estilo de gestión?](https://github.com/alvarov98/GESPRO_teoria_19/wiki/%C2%BFCu%C3%A1ndo-y-por-qu%C3%A9-emplear-uno-u-otro-estilo-de-gesti%C3%B3n%3F)
 * [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen)
+
+**INTRODUCCIÓN AL MODELO SCRUM**
+___
+* [El origen]()
+* [Introducción al modelo]()
+* [Control de la evolución del proyecto]()
+* [Las reuniones]()
+* [Los elementos]()
+* [Los roles]()
+* [Resumen]()

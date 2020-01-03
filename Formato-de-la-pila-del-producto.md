@@ -7,6 +7,7 @@ En el caso de emplear formato de lista, se recomienda que por lo menos se incluy
 * Descripción de la funcionalidad.
 * Campo o sistema de priorización.
 * Estimación
+
 Dependiendo del tipo de proyecto, funcionamiento del euqipo y su organización establecida, será de gran ayuda la inclusión 
 de estos campos adicionales:
 

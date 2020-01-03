@@ -22,7 +22,7 @@ En la ejecución de un proyecto son muchos los factores impredecibles en todas l
 
 Las prácticas y el entorno de trabajo ágiles facilitan la colaboración del equipo. Esta es necesaria, porque para que funcione la auto-organización como un control eficaz, cada miembro del equipo debe colaborar de forma abierta con los demás, según sus capacidades y no según su rol o su puesto. 
 
-*Visión general del proceso 
+* Visión general del proceso 
 
 Según las características del proyecto y las circunstancias del sprint puede determinarse una duración desde una hasta dos meses. El sprint es el núcleo central que proporciona la base de desarrollo iterativo e incremental. 
 

@@ -45,7 +45,7 @@ ___
 * [Requisitos y visión del producto](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Requisitos-y-visi%C3%B3n-del-producto)
 * [Pila del producto: Los requisitos del cliente](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Pila-del-producto:-Los-requisitos-del-cliente)
 * [Formato de la pila del producto](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Formato-de-la-pila-del-producto)
-* [Pila del sprint]()
+* [Pila del sprint](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Pila-del-sprint)
 * [El incremento]()
 * [Resumen]()
 

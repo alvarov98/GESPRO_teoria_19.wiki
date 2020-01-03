@@ -24,9 +24,9 @@ ___
 * [El origen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/El-origen)
 * [Introducción al modelo](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n-al-modelo)
 * [Control de la evolución del proyecto](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Control-de-la-evoluci%C3%B3n-del-proyecto)
-* [Las Reuniones](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Las-Reuniones)
-* [Los Elementos](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Los-Elementos)
-* [Los Roles](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Los-Roles)
+* [Las reuniones](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Las-Reuniones)
+* [Los elementos](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Los-elementos)
+* [Los roles](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Los-roles)
 * [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen-Introducci%C3%B3n)
 
 **ROLES Y RESPONSABILIDADES DE PROYECTO**
@@ -43,7 +43,7 @@ ___
 * [Introducción](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n-elementos-scrum)
 * [Los requisitos en el desarrollo ágil](https://github.com/alvarov98/GESPRO_teoria_19/wiki/LOS-REQUISITOS-EN-EL-DESARROLLO-%C3%81GIL)
 * [Requisitos y visión del producto](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Requisitos-y-visi%C3%B3n-del-producto)
-* [Pila del producto: Los requisitos del cliente]()
+* [Pila del producto: Los requisitos del cliente](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Pila-del-producto:-Los-requisitos-del-cliente)
 * [Formato de la pila del producto]()
 * [Pila del sprint]()
 * [El incremento]()

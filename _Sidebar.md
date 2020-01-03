@@ -27,7 +27,7 @@ ___
 * [Las Reuniones](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Las-Reuniones)
 * [Los Elementos](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Los-Elementos)
 * [Los Roles](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Los-Roles)
-* [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen-Introducci%C3%B3n)
+* [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen-de-la-Introducci%C3%B3n-al-modelo-Scrum)
 
 **ROLES Y RESPONSABILIDADES DE PROYECTO**
 ___

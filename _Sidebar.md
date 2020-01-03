@@ -40,14 +40,14 @@ ___
 * [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen-Roles-y-responsabilidades-de-proyecto)
 
 **LOS ELEMENTOS DE SCRUM**
-*[Introducción]()
-*[Los requisitos en el desarrollo ágil]()
-*[Requisitos y visión del producto]()
-*[Pila del producto: Los requisitos del cliente]()
-*[Formato de la pila del producto]()
-*[Pila del sprint]()
-*[El incremento]()
-*[Resumen]()
+* [Introducción]()
+* [Los requisitos en el desarrollo ágil]()
+* [Requisitos y visión del producto]()
+* [Pila del producto: Los requisitos del cliente]()
+* [Formato de la pila del producto]()
+* [Pila del sprint]()
+* [El incremento]()
+* [Resumen]()
 
 **Scrum: Las reuniones**
 ___

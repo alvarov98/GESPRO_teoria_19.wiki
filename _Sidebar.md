@@ -39,6 +39,9 @@ ___
 * [Scrum Manager – Team Leader](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Scrum-Manager-%E2%80%93-Team-Leader)
 * [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen-Roles-y-responsabilidades-de-proyecto)
 
+**LOS ELEMENTOS DE SCRUM**
+
+
 **Scrum: Las reuniones**
 ___
 * [Introducción](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n-de-Scrum:-Las-reuniones)

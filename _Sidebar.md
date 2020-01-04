@@ -53,4 +53,4 @@ ___
 ___
 * [Introducción](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n-de-Scrum:-Las-reuniones)
 * [Planificación del sprint](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Planificaci%C3%B3n-del-sprint)
-* [Seguimiento del sprint](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n-de-Scrum:-Las-reuniones)
+* [Seguimiento del sprint](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Seguimiento-del-sprint)

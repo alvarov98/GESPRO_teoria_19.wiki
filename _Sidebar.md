@@ -50,7 +50,7 @@ ___
 * [El incremento](https://github.com/alvarov98/GESPRO_teoria_19/wiki/El-incremento)
 * [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen:-los-elemento-de-Scrum)
 
-**Scrum: Las reuniones**
+**SCRUM: LAS REUNIONES**
 ___
 * [Introducción](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Introducci%C3%B3n-de-Scrum:-Las-reuniones)
 * [Planificación del sprint](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Planificaci%C3%B3n-del-sprint)
@@ -58,7 +58,7 @@ ___
 * [Revisión del sprint](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Revisi%C3%B3n-del-sprint)
 * [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen-de-Scrum:-Las-reuniones)
 
-**Medición**
+**MEDICIÓN**
 ___
 * [Medición: Consideraciones](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Medici%C3%B3n:-consideraciones)
 * [Medición: Las unidades](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Medici%C3%B3n:-las-unidades)

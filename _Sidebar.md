@@ -58,6 +58,7 @@ ___
 * [Revisión del sprint](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Revisi%C3%B3n-del-sprint)
 * [Resumen](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Resumen-de-Scrum:-Las-reuniones)
 
-**Medicion**
+**Medición**
 ___
 * [Medición: Consideraciones](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Medici%C3%B3n:-consideraciones)
+* [Medición: Unidades](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Medici%C3%B3n:-las-unidades)

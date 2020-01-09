@@ -1,6 +1,7 @@
 `**Velocidad, trabajo y tiempo**`
 
 Velocidad, trabajo y tiempo son las tres magnitudes que mide la gestión de proyectos ágil, y componen la fórmula de la velocidad, definiéndola como: cantidad de trabajo realizada en por unidad de tiempo.
+
 Velocidad = Trabajo / Tiempo
 
 _Tiempo_

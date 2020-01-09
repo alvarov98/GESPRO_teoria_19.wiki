@@ -1,5 +1,7 @@
 `**Introducción**`
+
 _¿Por qué medir?_
+
 La información es la materia prima de la toma de decisiones, y la que puede ser objetivamente cuantificada proporciona criterios objetivos de gestión y seguimiento.
 
 Desde los niveles concretos de la programación, hasta los más amplios de la gestión global de la compañía, Scrum Management considera tres fondos de escala, o de zoom con los que se puede medir el trabajo
@@ -19,15 +21,20 @@ introducción se exponen consideraciones
 generales, comunes a los tres.
 
 `**Flexibilidad y sentido común**`
+
 _Medir es costoso_
+
 Antes de incorporar un procedimiento de medición, se debe cuestionar su conveniencia, y la forma en la que se aplicará.
 
 _Medir no es un fin en sí mismo_
+
 No se deben implantar procesos de medición tan sólo porque sí.
 Tomar una lista más o menos “prestigiosa” de métricas e incorporarla a los procedimientos de la empresa, puede tentar por la imagen de profesionalidad que transmitirá un escenario de trabajo monitorizado con indicadores y complejas mediciones, pero no dice mucho a favor de cómo se han analizado y adaptado esas métricas a la realidad de los proyectos y la empresa.
 
 `**Criterios para el diseño y aplicación de métricas**`
+
 _Cuantas menos, mejor_
+
     Medir es costoso
     Medir añade burocracia
     El objetivo de “Scrum Management” es trabajar con la mejor relación valor / simplicidad.
@@ -47,6 +54,7 @@ El objetivo de la gestión Scrum es el valor, y la cuestión clave para la incor
 el valor que el proyecto va a aportar al cliente?
 
 _¿El indicador es apropiado para el fin que se debe conseguir?_
+
 Medir no es, o no debería ser, un fin en sí mismo.
 
 ¿Cuál es el fin?
@@ -57,6 +65,7 @@ Sea crítico. El que lo haga, o diga que lo hace la mayoría, no es una razón. 
 Determinar qué medir es la parte más difícil. En el mejor de los casos, las decisiones erróneas sólo supondrán un coste de gestión evitable; pero muchas veces empeorarán lo que se intentaba mejorar.
 
 _Medición de la eficiencia en la empresa_
+
 La organización XYZ, dedicada al desarrollo de software, está integrando un sistema de calidad y mejora integral para toda la empresa, que incluye métricas para conocer el grado de eficiencia en cada departamento.
 
 Para el de RR.HH. se ha diseñado e implantado un indicador habitual para estos casos, que determina la eficiencia en los procesos de selección de personal.
@@ -68,7 +77,8 @@ La implantación del indicador ha dado buenos resultados: desde su puesta en mar
 1.- Va reduciendo los costes que suponen la incorporación de nuevas personas a la empresa.
 2.- Va reduciendo los tiempos de respuesta a los departamentos que solicitan nuevo personal.
 
-`**Medición del avance del proyecto**`
+_Medición del avance del proyecto_
+
 La organización XYZ ha diseñado un cuadro de información para mostrar el grado de avance de cada proyecto.
 
 Los indicadores de progreso de los proyectos, y de las tareas en las que se descomponen, se elaboran con el sistema clásico de la gestión de proyectos predictiva:
@@ -77,6 +87,7 @@ Los indicadores de progreso de los proyectos, y de las tareas en las que se desc
 3.- La diferencia muestra el porcentaje ejecutado de las tareas, y por tanto, el de cada proyecto.
 
 _Medición de la eficiencia de los trabajos de programación_
+
 La organización XYZ ha adoptado métricas estándar de eficiencia de Ingeniería del Software:
 LOC/Hour: Número total de líneas de código nuevas o modificadas en cada hora.
 
@@ -89,6 +100,7 @@ También se incorporaron indicadores “appraisal time” para medir tiempo y co
 Y por el temor a que el sistema de medición pueda resultar excesivamente costoso se incorporan también indicadores de coste de calidad (COQ) que miden los tiempos de revisión y los contrastan con las mejoras en los tiempos eliminados por reducción de fallos.
 
 _¿Lo que vamos a medir es un indicador válido de lo que queremos conocer?_
+
 Hay tareas de programación relativamente mecánicas, orientadas más a la integración y configuración que en al desarrollo de nuevos sistemas.
 Para aquellas puede resultar medianamente acertado considerar la eficiencia como volumen de trabajo realizado por unidad de tiempo.
 
@@ -107,6 +119,7 @@ En nuestro trabajo son muchos los parámetros que se pueden medir con criterios 
 ¿No nos estará pasando lo mismo cuando pretendemos medir: la facilidad de uso, la facilidad de mantenimiento, la flexibilidad, la transportabillidad, la complejidad, etc.?
 
 `**Resumen**`
+
 Las métricas se pueden aplicar en el nivel de gestión de la organización, de gestión de los proyectos o de construcción de la solución técnica.
 
 En el diseño e implantación de métricas se debe considerar:

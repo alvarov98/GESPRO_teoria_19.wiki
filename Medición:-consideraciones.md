@@ -5,9 +5,13 @@ _¿Por qué medir?_
 La información es la materia prima de la toma de decisiones, y la que puede ser objetivamente cuantificada proporciona criterios objetivos de gestión y seguimiento.
 
 Desde los niveles concretos de la programación, hasta los más amplios de la gestión global de la compañía, Scrum Management considera tres fondos de escala, o de zoom con los que se puede medir el trabajo
+
     Desarrollo y gestión de la solución técnica.
+
     Gestión de proyecto.
+
     Gestión de la organización.
+
 
 En el primero se puede medir, por ejemplo, la
 proporción de polimorfismo del código de un
@@ -35,9 +39,13 @@ Tomar una lista más o menos “prestigiosa” de métricas e incorporarla a los
 
 _Cuantas menos, mejor_
 
+
     Medir es costoso
+
     Medir añade burocracia
+
     El objetivo de “Scrum Management” es trabajar con la mejor relación valor / simplicidad.
+
 
 Cuestiones para cada indicador:
 ¿Por qué se va a usar?

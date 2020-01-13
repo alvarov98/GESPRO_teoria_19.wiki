@@ -62,3 +62,4 @@ ___
 ___
 * [Medición: Consideraciones](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Medici%C3%B3n:-consideraciones)
 * [Medición: Las unidades](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Medici%C3%B3n:-las-unidades)
+* [Medicion: Usos y herramientas](https://github.com/alvarov98/GESPRO_teoria_19/wiki/Medicion:-Usos-y-Herramientas)
